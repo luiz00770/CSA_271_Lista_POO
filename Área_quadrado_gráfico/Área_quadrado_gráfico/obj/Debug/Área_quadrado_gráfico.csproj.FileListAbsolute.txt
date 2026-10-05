@@ -1,0 +1,11 @@
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\bin\Debug\Área_quadrado_gráfico.exe.config
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\bin\Debug\Área_quadrado_gráfico.exe
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\bin\Debug\Área_quadrado_gráfico.pdb
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.Form1.resources
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.Properties.Resources.resources
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.csproj.GenerateResource.cache
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.exe
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.pdb
+C:\Users\aluno\source\repos\Área_quadrado_gráfico\Área_quadrado_gráfico\obj\Debug\Área_quadrado_gráfico.exe.config
