@@ -1,0 +1,10 @@
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\obj\Debug\Forma_Triângulo.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\obj\Debug\Forma_Triângulo.Form1.resources
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\obj\Debug\Forma_Triângulo.Properties.Resources.resources
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\obj\Debug\Forma_Triângulo.csproj.GenerateResource.cache
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\obj\Debug\Forma_Triângulo.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\bin\Debug\Forma_Triângulo.exe.config
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\bin\Debug\Forma_Triângulo.exe
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\bin\Debug\Forma_Triângulo.pdb
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\obj\Debug\Forma_Triângulo.exe
+C:\Users\aluno\source\repos\Forma_Triângulo\Forma_Triângulo\obj\Debug\Forma_Triângulo.pdb
