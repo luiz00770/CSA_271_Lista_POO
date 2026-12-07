@@ -1,0 +1,11 @@
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.Form1.resources
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.Properties.Resources.resources
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.csproj.GenerateResource.cache
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\bin\Debug\Triângulo_retângulo.exe.config
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\bin\Debug\Triângulo_retângulo.exe
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\bin\Debug\Triângulo_retângulo.pdb
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.exe
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.pdb
+C:\Users\aluno\source\repos\Triângulo_retângulo\Triângulo_retângulo\obj\Debug\Triângulo_retângulo.exe.config
